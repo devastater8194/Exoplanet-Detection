@@ -1,4 +1,4 @@
-# 🌌 Exoplanet Hunting: EDA + Prediction using SMOTE
+#  Exoplanet Hunting: EDA + Prediction using SMOTE
 
 Detecting exoplanets from stellar flux time-series data using exploratory data analysis, dimensionality reduction, class-imbalance handling, and a comparison of classical ML, deep learning, and gradient boosting models.
 
